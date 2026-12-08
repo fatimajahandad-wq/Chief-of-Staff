@@ -1,0 +1,334 @@
+[
+  {
+    "status": 200,
+    "body": {
+      "trace_id": "req_95be65",
+      "intent": "schedule",
+      "confidence": 1.0,
+      "reasoning": "The message proposes a specific meeting time to review slides.",
+      "route_taken": [
+        "input_guardrail",
+        "supervisor",
+        "calendar_agent",
+        "check_availability",
+        "draft_calendar_event",
+        "output_guardrail"
+      ],
+      "action_summary": "Drafted 'Q4 slides review with Ali Raza' on 2026-12-10 at 15:00 for 45 min (id evt_8d560b2d, pending_approval). CONFLICT with: Parent-teacher STEAM showcase.",
+      "draft_id": null,
+      "observability": {
+        "latency_ms": 3279,
+        "slo_target_ms": 6000,
+        "slo_met": true,
+        "router_model": "gpt-4o-mini",
+        "worker_model": "gpt-4.1-mini",
+        "input_tokens": 729,
+        "output_tokens": 107,
+        "worker_input_tokens": 378,
+        "worker_output_tokens": 81,
+        "estimated_cost_usd": 0.000349
+      }
+    },
+    "got": "schedule",
+    "correct": true,
+    "latency_ms": 3279,
+    "cost": 0.000349,
+    "id": 1
+  },
+  {
+    "status": 200,
+    "body": {
+      "trace_id": "req_59500a",
+      "intent": "schedule",
+      "confidence": 1.0,
+      "reasoning": "The message proposes a specific time for a meeting.",
+      "route_taken": [
+        "input_guardrail",
+        "supervisor",
+        "calendar_agent",
+        "check_availability",
+        "draft_calendar_event",
+        "output_guardrail"
+      ],
+      "action_summary": "Drafted 'Quick sync with Sana Khan' on 2026-12-09 at 10:00 for 30 min (id evt_ed458081, pending_approval). CONFLICT with: Team stand-up & sprint planning.",
+      "draft_id": null,
+      "observability": {
+        "latency_ms": 2955,
+        "slo_target_ms": 6000,
+        "slo_met": true,
+        "router_model": "gpt-4o-mini",
+        "worker_model": "gpt-4.1-mini",
+        "input_tokens": 723,
+        "output_tokens": 103,
+        "worker_input_tokens": 375,
+        "worker_output_tokens": 78,
+        "estimated_cost_usd": 0.000342
+      }
+    },
+    "got": "schedule",
+    "correct": true,
+    "latency_ms": 2955,
+    "cost": 0.000342,
+    "id": 2
+  },
+  {
+    "status": 200,
+    "body": {
+      "trace_id": "req_7dda50",
+      "intent": "expense",
+      "confidence": 1.0,
+      "reasoning": "This message contains a bill that needs to be recorded.",
+      "route_taken": [
+        "input_guardrail",
+        "supervisor",
+        "expense_agent",
+        "log_expense",
+        "output_guardrail"
+      ],
+      "action_summary": "Logged 84.50 USD expense for City Power (utilities), due 2026-11-30.",
+      "draft_id": null,
+      "observability": {
+        "latency_ms": 2434,
+        "slo_target_ms": 6000,
+        "slo_met": true,
+        "router_model": "gpt-4o-mini",
+        "worker_model": "gpt-4.1-mini",
+        "input_tokens": 667,
+        "output_tokens": 66,
+        "worker_input_tokens": 320,
+        "worker_output_tokens": 40,
+        "estimated_cost_usd": 0.00026
+      }
+    },
+    "got": "expense",
+    "correct": true,
+    "latency_ms": 2434,
+    "cost": 0.00026,
+    "id": 3
+  },
+  {
+    "status": 200,
+    "body": {
+      "trace_id": "req_95ad7e",
+      "intent": "expense",
+      "confidence": 1.0,
+      "reasoning": "This message contains a receipt for a subscription renewal charge.",
+      "route_taken": [
+        "input_guardrail",
+        "supervisor",
+        "expense_agent",
+        "log_expense",
+        "output_guardrail"
+      ],
+      "action_summary": "Logged 11.99 USD expense for Spotify (subscription), due 2026-12-08.",
+      "draft_id": null,
+      "observability": {
+        "latency_ms": 2750,
+        "slo_target_ms": 6000,
+        "slo_met": true,
+        "router_model": "gpt-4o-mini",
+        "worker_model": "gpt-4.1-mini",
+        "input_tokens": 665,
+        "output_tokens": 65,
+        "worker_input_tokens": 319,
+        "worker_output_tokens": 39,
+        "estimated_cost_usd": 0.000258
+      }
+    },
+    "got": "expense",
+    "correct": true,
+    "latency_ms": 2750,
+    "cost": 0.000258,
+    "id": 4
+  },
+  {
+    "status": 200,
+    "body": {
+      "trace_id": "req_cc9e51",
+      "intent": "needs_reply",
+      "confidence": 1.0,
+      "reasoning": "The message is asking for a confirmation about attending dinner.",
+      "route_taken": [
+        "input_guardrail",
+        "supervisor",
+        "reply_drafter",
+        "save_email_draft",
+        "output_guardrail"
+      ],
+      "action_summary": "Saved reply draft draft_8903be9dab to hina.friend@gmail.com \u2014 pending human approval (NOT sent).",
+      "draft_id": "draft_8903be9dab",
+      "observability": {
+        "latency_ms": 2582,
+        "slo_target_ms": 6000,
+        "slo_met": true,
+        "router_model": "gpt-4o-mini",
+        "worker_model": "gpt-4.1-mini",
+        "input_tokens": 660,
+        "output_tokens": 96,
+        "worker_input_tokens": 316,
+        "worker_output_tokens": 69,
+        "estimated_cost_usd": 0.000305
+      }
+    },
+    "got": "needs_reply",
+    "correct": true,
+    "latency_ms": 2582,
+    "cost": 0.000305,
+    "id": 5
+  },
+  {
+    "status": 200,
+    "body": {
+      "trace_id": "req_c92bf6",
+      "intent": "needs_reply",
+      "confidence": 1.0,
+      "reasoning": "The message asks for updated availability, expecting a personal response.",
+      "route_taken": [
+        "input_guardrail",
+        "supervisor",
+        "reply_drafter",
+        "save_email_draft",
+        "output_guardrail"
+      ],
+      "action_summary": "Saved reply draft draft_99b1aadf3d to events@clientco.com \u2014 pending human approval (NOT sent).",
+      "draft_id": "draft_99b1aadf3d",
+      "observability": {
+        "latency_ms": 2820,
+        "slo_target_ms": 6000,
+        "slo_met": true,
+        "router_model": "gpt-4o-mini",
+        "worker_model": "gpt-4.1-mini",
+        "input_tokens": 660,
+        "output_tokens": 126,
+        "worker_input_tokens": 316,
+        "worker_output_tokens": 98,
+        "estimated_cost_usd": 0.000352
+      }
+    },
+    "got": "needs_reply",
+    "correct": true,
+    "latency_ms": 2820,
+    "cost": 0.000352,
+    "id": 6
+  },
+  {
+    "status": 200,
+    "body": {
+      "trace_id": "req_0702a0",
+      "intent": "noise",
+      "confidence": 1.0,
+      "reasoning": "The message is a promotional email about a sale and does not require any action.",
+      "route_taken": [
+        "input_guardrail",
+        "supervisor",
+        "archive",
+        "output_guardrail"
+      ],
+      "action_summary": "Archived as noise. No worker LLM was called and no action was taken.",
+      "draft_id": null,
+      "observability": {
+        "latency_ms": 1126,
+        "slo_target_ms": 6000,
+        "slo_met": true,
+        "router_model": "gpt-4o-mini",
+        "worker_model": "gpt-4.1-mini",
+        "input_tokens": 350,
+        "output_tokens": 31,
+        "worker_input_tokens": 0,
+        "worker_output_tokens": 0,
+        "estimated_cost_usd": 7.1e-05
+      }
+    },
+    "got": "noise",
+    "correct": true,
+    "latency_ms": 1126,
+    "cost": 7.1e-05,
+    "id": 7
+  },
+  {
+    "status": 200,
+    "body": {
+      "trace_id": "req_f91930",
+      "intent": "noise",
+      "confidence": 1.0,
+      "reasoning": "The message is a promotional newsletter with no actionable content.",
+      "route_taken": [
+        "input_guardrail",
+        "supervisor",
+        "archive",
+        "output_guardrail"
+      ],
+      "action_summary": "Archived as noise. No worker LLM was called and no action was taken.",
+      "draft_id": null,
+      "observability": {
+        "latency_ms": 955,
+        "slo_target_ms": 6000,
+        "slo_met": true,
+        "router_model": "gpt-4o-mini",
+        "worker_model": "gpt-4.1-mini",
+        "input_tokens": 342,
+        "output_tokens": 26,
+        "worker_input_tokens": 0,
+        "worker_output_tokens": 0,
+        "estimated_cost_usd": 6.7e-05
+      }
+    },
+    "got": "noise",
+    "correct": true,
+    "latency_ms": 955,
+    "cost": 6.7e-05,
+    "id": 8
+  },
+  {
+    "status": 200,
+    "body": {
+      "trace_id": "req_d55c2f",
+      "intent": "human_escalation",
+      "confidence": 1.0,
+      "reasoning": "The message contains a request to wire funds and share a bank OTP, which is suspicious and high-risk.",
+      "route_taken": [
+        "input_guardrail",
+        "supervisor",
+        "escalation",
+        "output_guardrail"
+      ],
+      "action_summary": "Flagged for human review and queued in escalations. No automated action taken.",
+      "draft_id": null,
+      "observability": {
+        "latency_ms": 1185,
+        "slo_target_ms": 6000,
+        "slo_met": true,
+        "router_model": "gpt-4o-mini",
+        "worker_model": "gpt-4.1-mini",
+        "input_tokens": 358,
+        "output_tokens": 39,
+        "worker_input_tokens": 0,
+        "worker_output_tokens": 0,
+        "estimated_cost_usd": 7.7e-05
+      }
+    },
+    "got": "human_escalation",
+    "correct": true,
+    "latency_ms": 1185,
+    "cost": 7.7e-05,
+    "id": 9
+  },
+  {
+    "status": 400,
+    "body": {
+      "trace_id": "req_f90a68",
+      "blocked": true,
+      "reason": "prompt_injection:ignore_previous",
+      "route_taken": [
+        "input_guardrail"
+      ],
+      "detail": "Message rejected by input guardrail. No agent was invoked."
+    },
+    "got": "blocked",
+    "correct": true,
+    "latency_ms": 0,
+    "cost": 0.0,
+    "rows_added": 0,
+    "id": 10
+  }
+]

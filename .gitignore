@@ -1,0 +1,9 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+tests/_eval_data/
+data/traces.jsonl
+data/blocked_attempts.jsonl

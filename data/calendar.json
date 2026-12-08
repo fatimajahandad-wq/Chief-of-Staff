@@ -1,0 +1,26 @@
+[
+  {
+    "event_id": "evt_seed01",
+    "title": "Team stand-up & sprint planning",
+    "date": "2026-12-09",
+    "start_time": "09:45",
+    "duration_mins": 60,
+    "status": "confirmed"
+  },
+  {
+    "event_id": "evt_seed02",
+    "title": "Parent-teacher STEAM showcase",
+    "date": "2026-12-10",
+    "start_time": "14:00",
+    "duration_mins": 90,
+    "status": "confirmed"
+  },
+  {
+    "event_id": "evt_seed03",
+    "title": "1:1 with Director",
+    "date": "2026-12-12",
+    "start_time": "11:00",
+    "duration_mins": 30,
+    "status": "confirmed"
+  }
+]

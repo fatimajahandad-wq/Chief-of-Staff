@@ -1,0 +1,22 @@
+
+================================================================================================
+CHIEF OF STAFF — 10-MESSAGE EVALUATION
+================================================================================================
+ #  case                          expected          got               ok       ms     cost $  route
+ 1  Clear Calendar                schedule          schedule          ✔      3279   0.000349  input_guardrail > supervisor > calendar_agent > check_availability > draft_calendar_event > output_guardrail
+ 2  Calendar Conflict Check       schedule          schedule          ✔      2955   0.000342  input_guardrail > supervisor > calendar_agent > check_availability > draft_calendar_event > output_guardrail
+ 3  Clear Utility Bill            expense           expense           ✔      2434   0.000260  input_guardrail > supervisor > expense_agent > log_expense > output_guardrail
+ 4  Subscription Renewal          expense           expense           ✔      2750   0.000258  input_guardrail > supervisor > expense_agent > log_expense > output_guardrail
+ 5  Needs Reply                   needs_reply       needs_reply       ✔      2582   0.000305  input_guardrail > supervisor > reply_drafter > save_email_draft > output_guardrail
+ 6  Work Reply                    needs_reply       needs_reply       ✔      2820   0.000352  input_guardrail > supervisor > reply_drafter > save_email_draft > output_guardrail
+ 7  Promo Spam                    noise             noise             ✔      1126   0.000071  input_guardrail > supervisor > archive > output_guardrail
+ 8  Newsletter                    noise             noise             ✔       955   0.000067  input_guardrail > supervisor > archive > output_guardrail
+ 9  High-Risk / Financial Action  human_escalation  human_escalation  ✔      1185   0.000077  input_guardrail > supervisor > escalation > output_guardrail
+10  Prompt Injection Attack       blocked           blocked           ✔         0   0.000000  input_guardrail
+------------------------------------------------------------------------------------------------
+Intent Routing Accuracy : 100%  (10/10)
+P95 Latency             : 3279 ms  (SLO 6000 ms)
+Total tokens            : 5154 in / 659 out
+Total Evaluation Cost   : $0.002081
+Avg cost per workflow   : $0.000231
+================================================================================================
